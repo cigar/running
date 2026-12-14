@@ -1,13 +1,9 @@
 {
-  "total_distance_km": 36273.28,
-  "last_12_months_km": 859.58,
+  "total_distance_km": 36303.99,
+  "last_12_months_km": 787.08,
   "last_12_months": {
-    "total_km": 859.58,
+    "total_km": 787.08,
     "months": [
-      {
-        "month": "2025-12",
-        "km": 103.22
-      },
       {
         "month": "2026-01",
         "km": 126.86
@@ -50,104 +46,108 @@
       },
       {
         "month": "2026-11",
-        "km": 28.5
+        "km": 44.85
+      },
+      {
+        "month": "2026-12",
+        "km": 14.37
       }
     ]
   },
   "last_15_days": {
-    "total_km": 19.46,
+    "total_km": 14.37,
     "morning_km": 0.0,
-    "afternoon_km": 19.46,
+    "afternoon_km": 14.37,
     "days": [
       {
-        "date": "2026-11-07",
+        "date": "2026-11-30",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-08",
+        "date": "2026-12-01",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-09",
-        "morning_km": 0.0,
-        "afternoon_km": 6.11,
-        "total_km": 6.11
-      },
-      {
-        "date": "2026-11-10",
+        "date": "2026-12-02",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-11",
-        "morning_km": 0.0,
-        "afternoon_km": 8.1,
-        "total_km": 8.1
-      },
-      {
-        "date": "2026-11-12",
+        "date": "2026-12-03",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-13",
+        "date": "2026-12-04",
+        "morning_km": 0.0,
+        "afternoon_km": 8.01,
+        "total_km": 8.01
+      },
+      {
+        "date": "2026-12-05",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-14",
+        "date": "2026-12-06",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-15",
+        "date": "2026-12-07",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-16",
-        "morning_km": 0.0,
-        "afternoon_km": 5.25,
-        "total_km": 5.25
-      },
-      {
-        "date": "2026-11-17",
+        "date": "2026-12-08",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-12-09",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-12-10",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-20",
+        "date": "2026-12-11",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
       },
       {
-        "date": "2026-11-21",
+        "date": "2026-12-12",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "morning_km": 0.0,
+        "afternoon_km": 0.0,
+        "total_km": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "morning_km": 0.0,
+        "afternoon_km": 6.36,
+        "total_km": 6.36
       }
     ]
   },
