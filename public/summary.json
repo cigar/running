@@ -1,8 +1,8 @@
 {
-  "total_distance_km": 36311.17,
-  "last_12_months_km": 794.25,
+  "total_distance_km": 36319.27,
+  "last_12_months_km": 802.36,
   "last_12_months": {
-    "total_km": 794.25,
+    "total_km": 802.36,
     "months": [
       {
         "month": "2026-01",
@@ -50,21 +50,15 @@
       },
       {
         "month": "2026-12",
-        "km": 21.54
+        "km": 29.65
       }
     ]
   },
   "last_15_days": {
-    "total_km": 13.54,
+    "total_km": 21.64,
     "morning_km": 0.0,
-    "afternoon_km": 13.54,
+    "afternoon_km": 21.64,
     "days": [
-      {
-        "date": "2026-12-06",
-        "morning_km": 0.0,
-        "afternoon_km": 0.0,
-        "total_km": 0.0
-      },
       {
         "date": "2026-12-07",
         "morning_km": 0.0,
@@ -145,6 +139,12 @@
       },
       {
         "date": "2026-12-20",
+        "morning_km": 0.0,
+        "afternoon_km": 8.11,
+        "total_km": 8.11
+      },
+      {
+        "date": "2026-12-21",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
