@@ -54,16 +54,10 @@
     ]
   },
   "last_15_days": {
-    "total_km": 26.85,
+    "total_km": 20.48,
     "morning_km": 0.0,
-    "afternoon_km": 26.85,
+    "afternoon_km": 20.48,
     "days": [
-      {
-        "date": "2026-12-14",
-        "morning_km": 0.0,
-        "afternoon_km": 6.36,
-        "total_km": 6.36
-      },
       {
         "date": "2026-12-15",
         "morning_km": 0.0,
@@ -144,6 +138,12 @@
       },
       {
         "date": "2026-12-28",
+        "morning_km": 0.0,
+        "afternoon_km": 0.0,
+        "total_km": 0.0
+      },
+      {
+        "date": "2026-12-29",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
