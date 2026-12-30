@@ -1,7 +1,7 @@
 {
-  "last_12_months_km": 807.56,
+  "last_12_months_km": 814.99,
   "last_12_months": {
-    "total_km": 807.56,
+    "total_km": 814.99,
     "months": [
       {
         "month": "2026-01",
@@ -49,21 +49,15 @@
       },
       {
         "month": "2026-12",
-        "km": 34.85
+        "km": 42.28
       }
     ]
   },
   "last_15_days": {
-    "total_km": 20.48,
+    "total_km": 27.91,
     "morning_km": 0.0,
-    "afternoon_km": 20.48,
+    "afternoon_km": 27.91,
     "days": [
-      {
-        "date": "2026-12-15",
-        "morning_km": 0.0,
-        "afternoon_km": 0.0,
-        "total_km": 0.0
-      },
       {
         "date": "2026-12-16",
         "morning_km": 0.0,
@@ -144,6 +138,12 @@
       },
       {
         "date": "2026-12-29",
+        "morning_km": 0.0,
+        "afternoon_km": 7.43,
+        "total_km": 7.43
+      },
+      {
+        "date": "2026-12-30",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
@@ -51013,6 +51013,22 @@
       "average_heartrate": 165.0,
       "average_speed": 2.9519999027252197,
       "elevation_gain": 17.0,
+      "streak": 1
+    },
+    {
+      "run_id": 1798531524000,
+      "name": "嘉定区 跑步",
+      "distance": 7429.47,
+      "moving_time": "0:38:59.005000",
+      "type": "Run",
+      "subtype": "",
+      "start_date": "2026-12-29 08:05:24",
+      "start_date_local": "2026-12-29 16:05:24",
+      "location_country": "安亭镇, 嘉定区, 上海市, 201804, 中国",
+      "summary_polyline": "u{~}DustbVz@bB\\`GoCjTKzD`a@CnDr@xHpG~QtSxB|I\\DlF{ChD{CtMmRnAcE`@}EYiLeHYif@_i@WiAvDiFa@cJgS~BnApd@s@jRcBlOwAYfA}KC{C}CiHyMkOUCwAbCDf@oA~@Sx@e@?",
+      "average_heartrate": 162.0,
+      "average_speed": 3.1740000247955322,
+      "elevation_gain": 11.0,
       "streak": 1
     }
   ]
