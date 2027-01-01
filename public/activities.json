@@ -1,12 +1,8 @@
 {
-  "last_12_months_km": 814.99,
+  "last_12_months_km": 688.13,
   "last_12_months": {
-    "total_km": 814.99,
+    "total_km": 688.13,
     "months": [
-      {
-        "month": "2026-01",
-        "km": 126.86
-      },
       {
         "month": "2026-02",
         "km": 122.82
@@ -50,20 +46,18 @@
       {
         "month": "2026-12",
         "km": 42.28
+      },
+      {
+        "month": "2027-01",
+        "km": 0.0
       }
     ]
   },
   "last_15_days": {
-    "total_km": 27.91,
+    "total_km": 20.74,
     "morning_km": 0.0,
-    "afternoon_km": 27.91,
+    "afternoon_km": 20.74,
     "days": [
-      {
-        "date": "2026-12-17",
-        "morning_km": 0.0,
-        "afternoon_km": 7.17,
-        "total_km": 7.17
-      },
       {
         "date": "2026-12-18",
         "morning_km": 0.0,
@@ -144,6 +138,12 @@
       },
       {
         "date": "2026-12-31",
+        "morning_km": 0.0,
+        "afternoon_km": 0.0,
+        "total_km": 0.0
+      },
+      {
+        "date": "2027-01-01",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
