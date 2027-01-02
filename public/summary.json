@@ -60,12 +60,6 @@
     "afternoon_km": 20.74,
     "days": [
       {
-        "date": "2026-12-18",
-        "morning_km": 0.0,
-        "afternoon_km": 0.0,
-        "total_km": 0.0
-      },
-      {
         "date": "2026-12-19",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
@@ -145,6 +139,12 @@
       },
       {
         "date": "2027-01-01",
+        "morning_km": 0.0,
+        "afternoon_km": 0.0,
+        "total_km": 0.0
+      },
+      {
+        "date": "2027-01-02",
         "morning_km": 0.0,
         "afternoon_km": 0.0,
         "total_km": 0.0
